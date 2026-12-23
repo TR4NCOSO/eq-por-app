@@ -23,6 +23,10 @@
 
 Em **Espectro de áudio**, clique no nome do bus para visualizar A1–A3, B1 ou B2. Use o medidor vertical para conferir a faixa isolada e o espectro para observar a mixagem do bus.
 
+## Roteamento do áudio
+
+![Aplicativos, microfones e player WAV passam pelo EQ e pelos masters. A1–A3 servem à escuta. B1/B2 podem enviar a mixagem a OBS ou Discord via cabo virtual. O gravador WAV lê o master selecionado.](imagens/roteamento.png)
+
 ## Ouvir no fone
 
 1. Em **Saídas A1–A3**, configure o fone em **A1**.
@@ -63,6 +67,10 @@ Se você já usa Voicemeeter, o seletor também pode reconhecer **Voicemeeter Ou
 - Use o fader para o nível da faixa e **Mixagem e voz** para pan, ganho individual de envio e dinâmica disponível. O limitador nos microfones e masters controla picos. Confira a indicação de redução de ganho quando níveis altos fizerem a saída comprimir.
 - O editor de microfone tem **Voz e ruído**, com expansor/gate, redução por nível, compressor, filtros, de-esser, saturação e mistura seco/molhado. Ajuste com voz de teste. O filtro por nível atenua passagens mais baixas e tem alcance limitado quando teclado ou ventilador se sobrepõe à fala.
 - Ajustes válidos afetam o áudio enquanto você edita. **Concluir** ou fechar o editor mantém os valores aceitos na mesa. **Salvar** grava a cena no disco.
+
+![Editor do equalizador com dez bandas, curva de resposta e pré-amplificação](imagens/equalizador.png)
+
+![Aba Voz e ruído com os controles de processamento do microfone](imagens/voz-e-ruido.png)
 
 ## Cenas, presets, gravação e atalhos
 
