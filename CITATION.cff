@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Se você usar este software em um trabalho, cite o projeto como indicado aqui."
+type: software
+title: EQ Por App
+authors:
+  - name: EQ Por App contributors
+version: "0.12.5"
+license: MIT

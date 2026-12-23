@@ -1,0 +1,35 @@
+#include <winver.h>
+#include "version.h"
+#include "resource.h"
+
+IDI_EQ_APP ICON "eq-app.ico"
+
+#ifdef EQ_BY_APP
+#define EQ_PRODUCT "EQ Por App"
+#else
+#define EQ_PRODUCT "EQ Native"
+#endif
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION EQ_FILE_VERSION
+ PRODUCTVERSION EQ_FILE_VERSION
+ FILEFLAGSMASK VS_FFI_FILEFLAGSMASK
+ FILEFLAGS 0
+ FILEOS VOS_NT_WINDOWS32
+ FILETYPE VFT_APP
+BEGIN
+ BLOCK "StringFileInfo"
+ BEGIN
+  BLOCK "041604b0"
+  BEGIN
+   VALUE "FileDescription", EQ_PRODUCT
+   VALUE "ProductName", EQ_PRODUCT
+   VALUE "FileVersion", EQ_VERSION_STRING
+   VALUE "ProductVersion", EQ_VERSION_STRING
+  END
+ END
+ BLOCK "VarFileInfo"
+ BEGIN
+  VALUE "Translation", 0x0416, 1200
+ END
+END

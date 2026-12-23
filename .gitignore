@@ -1,0 +1,16 @@
+/build/
+/build-*/
+/dist/
+/.task-runs/
+/validation/
+/.vs/
+*.user
+*.pfx
+*.p12
+*.pem
+*.key
+*.wav
+*.eqappscene
+*.eqscene
+*.eqpreset
+*.eqprofile

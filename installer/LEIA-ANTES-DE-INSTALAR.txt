@@ -1,0 +1,88 @@
+﻿EQ POR APP — INSTALAÇÃO E REMOÇÃO
+
+Requer Windows build 20348 ou posterior, incluindo Windows 11, em PCs x64.
+
+CONTROLE INTELIGENTE DE APLICATIVOS DO WINDOWS 11
+
+Esta compilação do EQ e seu instalador ainda não possuem assinatura digital
+de um editor reconhecido pelo Windows. O Controle Inteligente pode bloquear
+a execução quando não consegue estabelecer confiança no arquivo. A falta de
+assinatura é a razão de compatibilidade desta versão com essa proteção.
+
+INSTALAÇÃO
+
+Use a conta do Windows em que você utiliza o EQ. O instalador pede permissão
+de administrador para instalar o EQ e configurar a tarefa de recuperação
+de áudio. Se você usar credenciais de outra conta, os padrões de áudio
+registrados serão os dessa outra conta.
+
+Em uma atualização, o instalador faz uma cópia da última sessão em
+%LOCALAPPDATA%\EQPorApp\upgrade-backups. O novo EQ reabre a sessão com
+os dispositivos e os roteamentos salvos. O instalador encerra o EQ antigo
+automaticamente para salvar a sessão. A versão instalada é substituída na
+mesma pasta. A cópia portátil anterior identificada em execução ou em
+Iniciar com o Windows é removida depois que a instalação nova está pronta.
+
+INSTALAR E CONFIGURAR O CABO VIRTUAL
+
+Para ouvir pelo fone, escolha seu fone em A1. Para enviar a mixagem do EQ
+para outro aplicativo, instale o VB-CABLE da VB-Audio separadamente.
+Se o cabo já estiver instalado, vá direto para a etapa 3.
+
+1. Baixe o pacote Windows em https://vb-audio.com/Cable/ e extraia o ZIP.
+2. Execute VBCABLE_Setup_x64.exe como administrador, selecione Install
+   Driver e reinicie o Windows quando solicitado.
+3. Abra o EQ Por App e clique em Dispositivos. Em Saídas virtuais, abra B1
+   e escolha CABLE Output (VB-Audio Virtual Cable). O EQ mostra o nome da
+   entrada que o receptor usa e envia internamente para CABLE Input.
+4. Ligue B1 nas faixas que deseja enviar, inclusive a do microfone quando
+   necessário. Clique em Iniciar áudio. Use Ouvir B1 para conferir no fone.
+5. No Discord, escolha CABLE Output como Dispositivo de entrada. No OBS,
+   adicione uma fonte de Captura de entrada de áudio com CABLE Output
+   e confira o medidor da fonte.
+
+Use o fone ou os alto-falantes como saída padrão do Windows e do Discord.
+Deixe a saída do Discord fora do B1 da chamada, inclusive se a faixa
+SISTEMA estiver ligada. Evite monitorar a fonte do OBS para o mesmo cabo.
+Para gravar B1 sem cabo, deixe a saída em Nenhum / pendente, envie as
+faixas para B1, inicie o áudio e selecione B1 no Gravador antes de gravar.
+O cabo básico oferece um par. Para duas mixagens, por exemplo, escolha
+CABLE-A Output em B1 e CABLE-B Output em B2 após instalar os pares A e B
+separadamente pelo site oficial.
+
+RECUPERAÇÃO AUTOMÁTICA DE ÁUDIO
+
+Após a instalação, o EQ pode solicitar ao Agendador do Windows a
+recuperação do serviço Áudio do Windows. A solicitação só ocorre com o
+motor ligado, sem saídas reproduzindo e após pelo menos 12 segundos do
+erro 0x800706CC em dois ou mais dispositivos. Há um intervalo de 10 minutos
+entre tentativas. A tarefa fica disponível para a conta da instalação e é
+removida na desinstalação do EQ.
+
+DESINSTALAR E RESTAURAR
+
+Feche o EQ. No menu Iniciar, abra EQ Por App > Remover EQ Por App,
+ou use Configurações > Aplicativos > Aplicativos instalados > EQ Por App.
+
+O desinstalador permite restaurar os dispositivos padrão salvos antes da
+primeira instalação deste pacote. Use a mesma conta e reconecte os fones
+e microfones que eram usados naquele momento.
+
+A desinstalação do EQ mantém o cabo virtual instalado. Para removê-lo,
+use o instalador oficial da VB-Audio e selecione Remove Driver.
+
+Há também um atalho Restaurar áudio anterior ao EQ no menu Iniciar.
+O backup está na pasta da instalação, em state\audio-before.ini.
+Se a restauração falhar ou você optar por ignorá-la, esse backup é preservado.
+
+A restauração abrange os dispositivos padrão de reprodução e gravação
+registrados pelo instalador. Alterações anteriores à primeira instalação,
+rotas escolhidas manualmente no Mixer do Windows ou em outros programas,
+volumes, configurações de segurança e programas de terceiros exigem ajuste
+nesses respectivos locais. A desinstalação preserva suas cenas e presets
+em %LOCALAPPDATA%\EQPorApp.
+
+Se a opção Iniciar com o Windows do EQ apontar para o aplicativo removido,
+a entrada anterior registrada pelo instalador será restaurada, ou a entrada
+será removida quando não existia antes.
+
