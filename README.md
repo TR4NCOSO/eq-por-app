@@ -2,9 +2,16 @@
 
 Mixer e equalizador para Windows. Separe o áudio de aplicativos e microfones, aplique EQ e efeitos de voz e prepare mixagens para fones, gravação WAV, OBS ou Discord.
 
+![Demonstração do EQ Por App com o player WAV em reprodução, os medidores ativos e ajustes nas bandas de 125 Hz e 8 kHz](docs/imagens/mixer-demonstracao.gif)
+
+*O player reproduz um WAV de demonstração enquanto a curva do equalizador, o espectro e os medidores respondem aos ajustes.*
+
+<details>
+<summary>Ver a captura estática do mixer</summary>
+
 ![Mesa do EQ Por App 0.12.5 com faixas de aplicativos, player WAV, medidores, espectro e controles de saída A1–A3 e B1/B2](docs/imagens/mixer.png)
 
-*EQ Por App 0.12.5 reproduzindo um WAV de demonstração no mixer interno.*
+</details>
 
 ## Começar
 
